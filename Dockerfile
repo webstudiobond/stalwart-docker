@@ -1,6 +1,6 @@
 FROM ghcr.io/stalwartlabs/cli:2.0.2@sha256:93ff3e9728aceea26862931ff073457a2252594633ae7a57d5583baab20e2a98 AS cli-donor
 
-FROM ghcr.io/stalwartlabs/stalwart:v1.3.2-alpine@sha256:da1f6745d026202e26430888ea340fe6323933028dc27916f92f245ce3197180 AS stalwart-donor
+FROM ghcr.io/stalwartlabs/stalwart:v1.4.0-alpine@sha256:ffbb9843eca6f0efdd5305e20eba1a6e842a79d00fd137800feadda1961d5dc6 AS stalwart-donor
 
 FROM golang:1.27.5-alpine3.25@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS go-builder
 
